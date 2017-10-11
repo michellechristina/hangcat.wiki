@@ -8,7 +8,7 @@ Welcome to the hangcat wiki!
 * Lose: Number
 * Guesses: 6
 * getLettersInSecretWord: function that splits the secret into an array of letters and updates the secretWord
-* lettersYouveGuessed: Array
+* guessedLetters: Array
 
 * Start function: 
 *   reset lettersYouveGuessed
