@@ -8,6 +8,7 @@ var ui = {
 *  loops through the lettersInTheSecret word and creates a div for each letter, and adds the letter class, and data-attribute-letter of the letter
 * revealLettersOfCorrectGuesses => F // when the guesses correctly reveal the letter in the dom.
 * displayAlphabet => F
+* updateHangcatImage => F
 * start => F
 
 }
