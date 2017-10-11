@@ -3,6 +3,10 @@ start ui
 
 listen for keyup{
 
+if(game.guesses === 0){
+ui.msg = "you lose"
+}
+{
 if guessedLetter is in game.guessedLetters
 {
 update ui.msg = "Try again sucka"
@@ -24,4 +28,5 @@ else {
 game.guesses--;
 ui.updateHangcatImage()
 ui.updateAlphabet();
+}
 }
