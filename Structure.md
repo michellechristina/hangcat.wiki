@@ -1,5 +1,5 @@
 index.html
-*/assets
+* /assets
 *  > css
 *  > js
 *  > images
