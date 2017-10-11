@@ -3,7 +3,7 @@ Welcome to the hangcat wiki!
 * Game Object => Michelle
 * secretWords => From dictionary
 * dictionary: Array of guesswords
-* lettersInSecretWord: ""
+* lettersInSecretWord: [""]
 * Win: Number
 * Lose: Number
 * Guesses: 6
