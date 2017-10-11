@@ -1,8 +1,8 @@
 index.html
-*   > assets
-*     > css
-*     > js
-*     > images
+* > assets
+*  > css
+*  > js
+*  > images
 
 ---------------------------
 
