@@ -1,7 +1,9 @@
-#header
-#hangman
-#secretWord
-#guessedLetters alphabet
-#win
-#lose
-#footer
+* #header
+* #hangman
+* #message
+* #debug
+* #secretWord
+* #guessedLetters alphabet
+* #win
+* #lose
+* #footer
