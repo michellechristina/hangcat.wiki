@@ -16,17 +16,17 @@
     }
 
 
-guessedLetter
+    guessedLetter
 
-if(guessedLetter is in lettersInSecretWord){
+    if(guessedLetter is in lettersInSecretWord){
 
-ui.revealLettersOfCorrectGuesses();
-ui.updateAlphabet();
+    ui.revealLettersOfCorrectGuesses();
+    ui.updateAlphabet();
 
-}
-else {
-game.guesses--;
-ui.updateHangcatImage()
-ui.updateAlphabet();
-}
-}
+    }
+    else {
+    game.guesses--;
+    ui.updateHangcatImage()
+    ui.updateAlphabet();
+    }
+    }
